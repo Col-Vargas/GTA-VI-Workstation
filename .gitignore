@@ -1,0 +1,23 @@
+# Build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Release binaries (upload to GitHub Releases instead of git history)
+/Release/*.exe
+/Release/*.msi
+
+# Local caches, logs, and temporary files
+*.log
+*.tmp
+*.gz
+.DS_Store
+Thumbs.db
+
+# Internal development notes & unrelated local folders (excluded from repository)
+AGENTS.md
+ARCHITECTURE.md
+ROADMAP_V2.md
+/SteamProfile/
+/tools/
+/crates/viceforge-app/examples/

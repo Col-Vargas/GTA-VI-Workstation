@@ -1,0 +1,135 @@
+key|tr|de|es|ru|zh-CN|zh-TW|ja|ko|ar
+Select an archive|Bir arşiv seç|Archiv auswählen|Elige un archivo|Выберите архив|选择档案|選擇封存檔|アーカイブを選択|아카이브 선택|اختر أرشيفا
+No files match your search.|Aramanıza uyan dosya yok.|Keine passenden Dateien.|Ningún archivo coincide con la búsqueda.|Нет файлов по запросу.|没有匹配的文件。|沒有符合的檔案。|一致するファイルはありません。|검색과 일치하는 파일이 없습니다.|لا توجد ملفات مطابقة للبحث
+Select a file to preview it.|Önizlemek için bir dosya seç.|Datei für die Vorschau auswählen.|Elige un archivo para ver su vista previa.|Выберите файл для просмотра.|选择文件进行预览。|選擇檔案以預覽。|プレビューするファイルを選択してください。|미리 볼 파일을 선택하세요.|اختر ملفا لمعاينته
+Select an asset to inspect its artwork or structured data.|Görselini veya yapılandırılmış verisini incelemek için bir varlık seç.|Ein Asset auswählen, um Grafiken oder strukturierte Daten anzuzeigen.|Elige un recurso para ver sus gráficos o datos estructurados.|Выберите ресурс для просмотра графики или структурированных данных.|选择资源以查看图像或结构化数据。|選擇資源以查看圖像或結構化資料。|画像や構造化データを確認するアセットを選択してください。|이미지나 구조화된 데이터를 볼 에셋을 선택하세요.|اختر أصلا لعرض رسوماته أو بياناته المنظمة
+Matching archive names…|Arşiv adları eşleştiriliyor…|Archivnamen werden abgeglichen…|Identificando nombres de archivos…|Сопоставление имён файлов…|正在匹配档案名称…|正在比對封存檔名稱…|アーカイブ名を照合中…|아카이브 이름 확인 중…|جار مطابقة أسماء الأرشيف
+Unresolved|Çözümlenmemiş|Ungeklärt|Sin identificar|Не определено|未解析|未解析|未解決|미확인|غير معروف
+Map|Harita|Karte|Mapa|Карта|地图|地圖|マップ|지도|خريطة
+Collision|Çarpışma|Kollision|Colisión|Коллизия|碰撞|碰撞|コリジョン|충돌|التصادم
+Metadata|Meta veri|Metadaten|Metadatos|Метаданные|元数据|中繼資料|メタデータ|메타데이터|البيانات الوصفية
+Text tables|Metin tabloları|Texttabellen|Tablas de texto|Текстовые таблицы|文本表|文字表格|テキストテーブル|텍스트 테이블|جداول النصوص
+Shader|Gölgelendirici|Shader|Sombreador|Шейдер|着色器|著色器|シェーダー|셰이더|المظلل
+Script|Betik|Skript|Script|Скрипт|脚本|指令碼|スクリプト|스크립트|البرنامج النصي
+Audio|Ses|Audio|Audio|Звук|音频|音訊|音声|오디오|الصوت
+Video|Video|Video|Vídeo|Видео|视频|影片|動画|비디오|الفيديو
+Other|Diğer|Andere|Otros|Другие|其他|其他|その他|기타|أخرى
+Export file|Dosyayı dışa aktar|Datei exportieren|Exportar archivo|Экспорт файла|导出文件|匯出檔案|ファイルをエクスポート|파일 내보내기|تصدير الملف
+Stage replacement|Değişikliği sahnele|Ersatz vormerken|Preparar reemplazo|Подготовить замену|暂存替换|暫存取代|置換を登録|교체 준비|تجهيز الاستبدال
+Search key, label or text|Anahtar, etiket veya metin ara|Schlüssel, Label oder Text suchen|Buscar clave, etiqueta o texto|Поиск ключа, метки или текста|搜索键、标签或文本|搜尋鍵、標籤或文字|キー、ラベル、テキストを検索|키, 라벨 또는 텍스트 검색|ابحث عن مفتاح أو تسمية أو نص
+Search shaders|Gölgelendiricilerde ara|Shader suchen|Buscar sombreadores|Поиск шейдеров|搜索着色器|搜尋著色器|シェーダーを検索|셰이더 검색|البحث عن المظللات
+No structured preview is available for this asset.|Bu varlık için yapılandırılmış önizleme yok.|Für dieses Asset ist keine strukturierte Vorschau verfügbar.|No hay una vista previa estructurada para este recurso.|Структурированный просмотр этого ресурса недоступен.|此资源没有结构化预览。|此資源沒有結構化預覽。|このアセットに構造化プレビューはありません。|이 에셋에는 구조화된 미리 보기가 없습니다.|لا تتوفر معاينة منظمة لهذا الأصل
+This asset contains no supported artwork.|Bu varlıkta önizlenebilen görsel yok.|Dieses Asset enthält keine unterstützten Grafiken.|Este recurso no contiene gráficos compatibles.|В ресурсе нет поддерживаемой графики.|此资源没有受支持的图像。|此資源沒有受支援的圖像。|このアセットに対応する画像はありません。|이 에셋에 지원되는 이미지가 없습니다.|لا يحتوي هذا الأصل على رسومات مدعومة
+Stage PSO edit|PSO düzenlemesini sahnele|PSO-Änderung vormerken|Preparar edición PSO|Подготовить правку PSO|暂存 PSO 编辑|暫存 PSO 編輯|PSO 編集を登録|PSO 편집 준비|تجهيز تعديل PSO
+Stage text edits|Metin düzenlemelerini sahnele|Textänderungen vormerken|Preparar cambios de texto|Подготовить правки текста|暂存文本编辑|暫存文字編輯|テキスト編集を登録|텍스트 편집 준비|تجهيز تعديلات النص
+Scaleform tags and symbols|Scaleform etiketleri ve simgeleri|Scaleform-Tags und -Symbole|Etiquetas y símbolos de Scaleform|Теги и символы Scaleform|Scaleform 标签与符号|Scaleform 標籤與符號|Scaleform タグとシンボル|Scaleform 태그 및 심볼|وسوم ورموز Scaleform
+Scan maps|Haritaları tara|Karten scannen|Escanear mapas|Сканировать карты|扫描地图|掃描地圖|マップをスキャン|지도 스캔|مسح الخرائط
+2D map|2B harita|2D-Karte|Mapa 2D|Карта 2D|二维地图|二維地圖|2D マップ|2D 지도|الخريطة الثنائية
+Scene|Sahne|Szene|Escena|Сцена|场景|場景|シーン|장면|المشهد
+Triangles|Üçgenler|Dreiecke|Triángulos|Треугольники|三角形|三角形|三角形|삼각형|المثلثات
+Vertices|Köşeler|Eckpunkte|Vértices|Вершины|顶点|頂點|頂点|정점|الرؤوس
+Center|Merkez|Mittelpunkt|Centro|Центр|中心|中心|中心|중심|المركز
+Radius|Yarıçap|Radius|Radio|Радиус|半径|半徑|半径|반지름|نصف القطر
+Previous frame|Önceki kare|Vorheriges Bild|Fotograma anterior|Предыдущий кадр|上一帧|上一格|前のフレーム|이전 프레임|الإطار السابق
+Next frame|Sonraki kare|Nächstes Bild|Fotograma siguiente|Следующий кадр|下一帧|下一格|次のフレーム|다음 프레임|الإطار التالي
+Restart|Başa al|Neu starten|Reiniciar|Сначала|重新开始|重新開始|最初から|다시 시작|إعادة التشغيل
+Build and verify|Paketle ve doğrula|Packen und prüfen|Empaquetar y verificar|Собрать и проверить|打包并验证|封裝並驗證|ビルドと検証|빌드 및 검증|البناء والتحقق
+Clear list|Listeyi temizle|Liste leeren|Limpiar lista|Очистить список|清空列表|清空清單|リストを消去|목록 지우기|مسح القائمة
+Remove|Kaldır|Entfernen|Quitar|Удалить|移除|移除|削除|제거|إزالة
+Staged changes|Sahnelenen değişiklikler|Vorgemerkte Änderungen|Cambios preparados|Подготовленные изменения|已暂存的更改|已暫存的變更|登録された変更|준비된 변경 사항|التعديلات المجهزة
+Verification|Doğrulama|Überprüfung|Verificación|Проверка|验证|驗證|検証|검증|التحقق
+Select a texture pack in Explorer.|Gezgin’de bir doku paketi seç.|Texturpaket im Explorer auswählen.|Selecciona un paquete de texturas en el explorador.|Выберите пакет текстур в проводнике.|在资源浏览器中选择纹理包。|在資源瀏覽器中選擇紋理包。|エクスプローラーでテクスチャパックを選択してください。|탐색기에서 텍스처 팩을 선택하세요.|اختر حزمة خامات في المستكشف
+Select an audio bank or video in Explorer.|Gezgin’de bir ses bankası veya video seç.|Audiobank oder Video im Explorer auswählen.|Selecciona un banco de audio o vídeo en el explorador.|Выберите звуковой банк или видео в проводнике.|在资源浏览器中选择音频库或视频。|在資源瀏覽器中選擇音訊庫或影片。|エクスプローラーで音声バンクか動画を選択してください。|탐색기에서 오디오 뱅크 또는 동영상을 선택하세요.|اختر بنك صوت أو فيديو في المستكشف
+Select a model, map or collision asset in Explorer.|Gezgin’de bir model, harita veya çarpışma varlığı seç.|Modell, Karte oder Kollision im Explorer auswählen.|Selecciona un modelo, mapa o colisión en el explorador.|Выберите модель, карту или коллизию в проводнике.|在资源浏览器中选择模型、地图或碰撞资源。|在資源瀏覽器中選擇模型、地圖或碰撞資源。|エクスプローラーでモデル、マップ、コリジョンを選択してください。|탐색기에서 모델, 지도 또는 충돌 에셋을 선택하세요.|اختر نموذجا أو خريطة أو أصلا للتصادم في المستكشف
+Orbit / Pan / Zoom|Döndür / Kaydır / Yakınlaştır|Drehen / Verschieben / Zoomen|Girar / Desplazar / Zoom|Вращение / Сдвиг / Масштаб|旋转 / 平移 / 缩放|旋轉 / 平移 / 縮放|回転 / 移動 / ズーム|회전 / 이동 / 확대|تدوير / إزاحة / تكبير
+Stage an edit in Explorer, Textures or UI & Data.|Gezgin, Dokular veya Arayüz ve Veri’de bir düzenlemeyi sahnele.|Änderung im Explorer, in Texturen oder UI & Daten vormerken.|Prepara un cambio en el explorador, texturas o interfaz y datos.|Подготовьте правку в проводнике, текстурах или данных интерфейса.|在资源浏览器、纹理或界面与数据中暂存编辑。|在資源瀏覽器、紋理或介面與資料中暫存編輯。|エクスプローラー、テクスチャ、UI とデータから編集を登録してください。|탐색기, 텍스처 또는 UI 및 데이터에서 편집을 준비하세요.|جهز تعديلا في المستكشف أو الخامات أو الواجهة والبيانات
+Verified|Doğrulandı|Geprüft|Verificado|Проверено|已验证|已驗證|検証済み|검증됨|تم التحقق
+Warnings|Uyarılar|Warnungen|Advertencias|Предупреждения|警告|警告|警告|경고|تحذيرات
+Split channels|Kanalları ayır|Kanäle trennen|Separar canales|Разделить каналы|分离通道|||채널 분리|فصل القنوات
+Normal RG|Normal RG||||||||
+Compare the stored channels as grayscale.|Depolanan kanalları gri tonlamada karşılaştır.||||||||
+Reconstruct Z for an RG normal map.|RG normal haritası için Z bileşenini hesapla.||||||||
+R / G on top · B / A below|Üstte R / G · altta B / A|Oben R / G · unten B / A|Arriba R / G · abajo B / A|Вверху R / G · внизу B / A|||||
+Quick Asset Search (Ctrl+K)|Hızlı Varlık Arama (Ctrl+K)|Schnellsuche (Ctrl+K)|Búsqueda rápida (Ctrl+K)|Быстрый поиск (Ctrl+K)|快速搜索资源 (Ctrl+K)|快速搜尋資源 (Ctrl+K)|クイック検索 (Ctrl+K)|빠른 에셋 검색 (Ctrl+K)|بحث سريع (Ctrl+K)
+Search vehicles, characters, animals, weapons, textures, audio...|Araç, karakter, hayvan, silah, doku, ses veya video ara...|Fahrzeuge, Charaktere, Tiere, Waffen, Texturen, Audio suchen...|Buscar vehículos, personajes, animales, armas, texturas, audio...|Поиск транспорта, персонажей, животных, оружия, текстур, аудио...|搜索载具、角色、动物、武器、纹理、音频…|搜尋載具、角色、動物、武器、紋理、音訊…|車両、キャラ、動物、武器、テクスチャ、音声を検索…|차량, 캐릭터, 동물, 무기, 텍스처, 오디오 검색…|ابحث عن مركبات أو شخصيات أو أسلحة أو خامات أو صوت...
+Type at least 2 characters to search.|Aramak için en az 2 karakter yazın.|Mindestens 2 Zeichen eingeben.|Escribe al menos 2 caracteres para buscar.|Введите минимум 2 символа для поиска.|请至少输入 2 个字符进行搜索。|請至少輸入 2 個字元進行搜尋。|検索するには2文字以上入力してください。|검색하려면 2글자 이상 입력하세요.|اكتب حرفين على الأقل للبحث.
+Catalog not loaded yet.|Katalog henüz yüklenmedi.|Katalog noch nicht geladen.|El catálogo aún no se ha cargado.|Каталог ещё не загружен.|目录尚未加载。|目錄尚未載入。|カタログはまだ読み込まれていません。|카탈로그가 아직 로드되지 않았습니다.|لم يتم تحميل الفهرس بعد.
+Vehicles|Araçlar|Fahrzeuge|Vehículos|Транспорт|载具|載具|車両|차량|المركبات
+Characters|Karakterler|Charaktere|Personajes|Персонажи|角色|角色|キャラクター|캐릭터|الشخصيات
+Animals|Hayvanlar|Tiere|Animales|Животные|动物|動物|動物|동물|الحيوانات
+Weapons & Items|Silah ve Eşya|Waffen & Items|Armas y objetos|Оружие и предметы|武器与物品|武器與物品|武器とアイテム|무기 및 아이템|الأسلحة والعناصر
+All 3D|Tüm 3D|Alle 3D|Todo 3D|Все 3D|全部 3D|全部 3D|すべて 3D|전체 3D|كل 3D
+Search models...|Model ara...|Modelle suchen...|Buscar modelos...|Поиск моделей...|搜索模型…|搜尋模型…|モデルを検索…|모델 검색…|ابحث عن نماذج...
+Auto 360° Spin|Otomatik 360° Döndür|Auto 360°-Drehung|Giro automático 360°|Автоповорот 360°|自动 360° 旋转|自動 360° 旋轉|自動 360° 回転|자동 360° 회전|دوران تلقائي 360°
+Speed|Hız|Geschwindigkeit|Velocidad|Скорость|速度|速度|速度|속도|السرعة
+Camera Angles|Kamera Açıları|Kamerawinkel|Ángulos de cámara|Ракурсы камеры|相机视角|相機視角|カメラ角度|카메라 각도|زوايا الكاميرا
+Front|Ön|Vorne|Frente|Спереди|正面|正面|正面|정면|أمام
+Left|Sol|Links|Izquierda|Слева|左侧|左側|左|왼쪽|يسار
+Right|Sağ|Rechts|Derecha|Справа|右侧|右側|右|오른쪽|يمين
+Top|Üst|Oben|Arriba|Сверху|顶部|頂部|上|위|أعلى
+Explode (Take It Apart)|Parçala (Ayır)|Explodieren (Zerlegen)|Despiezar|Разборка (Взрыв-схема)|爆炸视图（拆解）|爆炸視圖（拆解）|分解表示|분해 보기|تفكيك النموذج
+Paint Color|Boya Tonu|Lackfarbe|Color de pintura|Цвет покраски|喷漆颜色|噴漆顏色|ペイントカラー|도색 색상|لون الطلاء
+Original|Orijinal|Original|Original|Оригинал|原色|原色|オリジナル|원본|أصلي
+Model Info & Export|Model Bilgisi ve Dışa Aktar|Modellinfo & Export|Info del modelo y exportar|Инфо и экспорт модели|模型信息与导出|模型資訊與匯出|モデル情報とエクスポート|모델 정보 및 내보내기|معلومات النموذج والتصدير
+GLB (Textured)|GLB (Dokulu)|GLB (Texturiert)|GLB (Con texturas)|GLB (с текстурами)|GLB（带纹理）|GLB（含紋理）|GLB（テクスチャ付）|GLB (텍스처 포함)|GLB (بالخامات)
+Part Visibility|Parça Görünürlüğü|Teilesichtbarkeit|Visibilidad de piezas|Видимость деталей|部件可见性|部件可見性|パーツ表示|부품 표시|رؤية الأجزاء
+Show All|Tümünü Göster|Alle zeigen|Mostrar todo|Показать все|全部显示|全部顯示|すべて表示|모두 표시|إظهار الكل
+Hide All|Tümünü Gizle|Alle ausblenden|Ocultar todo|Скрыть все|全部隐藏|全部隱藏|すべて非表示|모두 숨기기|إخفاء الكل
+Tuning & Related Parts|Modifiye ve Bağlı Parçalar|Tuning & Zubehörteile|Piezas de tuneo|Тюнинг и детали|改装与关联部件|改裝與關聯部件|チューニング・関連パーツ|튜닝 및 관련 부품|قطع التعديل والأجزاء المرتبطة
+Music & Radio|Müzik ve Radyo|Musik & Radio|Música y radio|Музыка и радио|音乐与电台|音樂與電台|音楽とラジオ|음악 및 라디오|الموسيقى والراديو
+Ambience|Ambiyans|Atmosphäre|Ambiente|Атмосфера|环境音|環境音|環境音|앰비언스|الأجواء
+Dialogue & Speech|Diyalog ve Konuşma|Dialoge & Sprache|Diálogos y voz|Диалоги и речь|对话与语音|對話與語音|会話と音声|대화 및 음성|الحوارات والكلام
+Sound Effects (SFX)|Ses Efektleri (SFX)|Soundeffekte (SFX)|Efectos de sonido (SFX)|Звуковые эффекты (SFX)|音效 (SFX)|音效 (SFX)|効果音 (SFX)|효과음 (SFX)|المؤثرات الصوتية
+All Audio|Tüm Sesler|Alle Audios|Todo el audio|Всё аудио|全部音频|全部音訊|すべての音声|전체 오디오|كل الصوتيات
+Search audio...|Ses ara...|Audio suchen...|Buscar audio...|Поиск аудио...|搜索音频…|搜尋音訊…|音声を検索…|오디오 검색…|ابحث عن صوت...
+Search videos...|Video ara...|Videos suchen...|Buscar vídeos...|Поиск видео...|搜索视频…|搜尋影片…|動画を検索…|비디오 검색…|ابحث عن فيديو...
+Select an audio file to play.|Oynatmak için bir ses dosyası seçin.|Audiodatei zum Abspielen auswählen.|Elige un archivo de audio para reproducir.|Выберите аудиофайл для воспроизведения.|选择要播放的音频文件。|選擇要播放的音訊檔案。|再生する音声ファイルを選択してください。|재생할 오디오 파일을 선택하세요.|اختر ملفا صوتيا للتشغيل.
+Select a video file to play.|İzlemek için bir video dosyası seçin.|Videodatei zum Abspielen auswählen.|Elige un archivo de vídeo para reproducir.|Выберите видеофайл для воспроизведения.|选择要播放的视频文件。|選擇要播放的影片檔案。|再生する動画ファイルを選択してください。|재생할 비디오 파일을 선택하세요.|اختر ملف فيديو للتشغيل.
+Playing…|Oynatılıyor…|Wird abgespielt…|Reproduciendo…|Воспроизведение…|正在播放…|正在播放…|再生中…|재생 중…|جار التشغيل…
+Audio Active|Ses Aktif|Ton aktiv|Audio activo|Звук активен|音频已启用|音訊已啟用|音声あり|오디오 활성|الصوت نشط
+No Audio|Sessiz|Kein Ton|Sin audio|Без звука|无音频|無音訊|音声なし|오디오 없음|بدون صوت
+Frame|Kare|Bild|Fotograma|Кадр|帧|影格|フレーム|프레임|إطار
+Click stream to decode|Çözmek için akışa tıkla|Zum Dekodieren klicken|Clic para decodificar|Нажмите для декодирования|点击解码音频流|點擊解碼音訊串流|クリックしてデコード|클릭하여 디코드|انقر لفك التشفير
+Game Languages|Oyun Dilleri|Spielsprachen|Idiomas del juego|Языки игры|游戏语言|遊戲語言|ゲーム言語|게임 언어|لغات اللعبة
+Export JSON|JSON Dışa Aktar|JSON exportieren|Exportar JSON|Экспорт JSON|导出 JSON|匯出 JSON|JSON エクスポート|JSON 내보내기|تصدير JSON
+Import JSON|JSON İçe Aktar|JSON importieren|Importar JSON|Импорт JSON|导入 JSON|匯入 JSON|JSON インポート|JSON 가져오기|استيراد JSON
+Stage Language Patch|Dil Yamasını Sahnele|Sprachpatch vormerken|Preparar parche de idioma|Подготовить языковой патч|暂存语言补丁|暫存語言補丁|言語パッチを登録|언어 패치 준비|تجهيز حزمة اللغة
+Select a language from the left panel.|Soldaki listeden bir dil seçin.|Sprache links auswählen.|Selecciona un idioma a la izquierda.|Выберите язык на панели слева.|请从左侧面板选择语言。|請從左側面板選擇語言。|左パネルから言語を選択してください。|왼쪽 패널에서 언어를 선택하세요.|اختر لغة من القائمة اليسرى.
+Fit|Sığdır|Anpassen|Ajustar|По размеру|适应窗口|符合視窗|画面に合わせる|화면 맞춤|ملاءمة
+Other Text Tables (GXT2)|Diğer Metin Tabloları (GXT2)|Andere Texttabellen (GXT2)|Otras tablas de texto (GXT2)|Другие текстовые таблицы (GXT2)|其他文本表 (GXT2)|其他文字表格 (GXT2)|その他のテキスト表 (GXT2)|기타 텍스트 테이블 (GXT2)|جداول نصوص أخرى (GXT2)
+Modified only|Sadece Düzenlenenler|Nur geänderte|Solo modificados|Только изменённые|仅已修改|僅已修改|変更のみ|수정된 항목만|المعدلة فقط
+All tables|Tüm Tablolar|Alle Tabellen|Todas las tablas|Все таблицы|全部表格|全部表格|すべてのテーブル|모든 테이블|كل الجداول
+Table|Tablo|Tabelle|Tabla|Таблица|表格|表格|テーブル|테이블|جدول
+Text / Translation|Metin / Çeviri|Text / Übersetzung|Texto / Traducción|Текст / Перевод|文本 / 翻译|文字 / 翻譯|テキスト / 翻訳|텍스트 / 번역|النص / الترجمة
+rows|satır|Zeilen|filas|строк|行|行|行|행|صفوف
+tables|tablo|Tabellen|tablas|таблиц|个表|個表|テーブル|테이블|جداول
+modified|düzenlendi|geändert|modificados|изменено|已修改|已修改|変更済み|수정됨|معدل
+Volume|Ses Seviyesi|Lautstärke|Volumen|Громкость|音量|音量|音量|볼륨|مستوى الصوت
+Previous|Önceki|Zurück|Anterior|Назад|上一步|上一步|前へ|이전|السابق
+Next|İleri|Weiter|Siguiente|Далее|下一步|下一步|次へ|다음|التالي
+Finish|Bitir|Fertig|Finalizar|Готово|完成|完成|完了|완료|إنهاء
+Skip|Geç|Überspringen|Omitir|Пропустить|跳过|略過|スキップ|건너뛰기|تخطي
+Welcome to Vice Workstation|Vice Workstation'a Hoş Geldiniz|Willkommen bei Vice Workstation|Bienvenido a Vice Workstation|Добро пожаловать в Vice Workstation|欢迎使用 Vice Workstation|歡迎使用 Vice Workstation|Vice Workstation へようこそ|Vice Workstation에 오신 것을 환영합니다|مرحبا بك في Vice Workstation
+Select your GTA VI game folder containing game_scarlett_master.exe and .rpf archives. Keys are read locally at runtime — never shipped.|game_scarlett_master.exe ve .rpf arşivlerini içeren GTA VI oyun klasörünüzü seçin. Anahtarlar çalışma zamanında yerel olarak okunur.|Wählen Sie Ihren GTA VI-Spielordner mit game_scarlett_master.exe und .rpf-Archiven aus. Schlüssel werden lokal zur Laufzeit gelesen.|Selecciona tu carpeta de GTA VI con game_scarlett_master.exe y los archivos .rpf. Las claves se leen localmente en tiempo de ejecución.|Выберите папку GTA VI с game_scarlett_master.exe и архивами .rpf. Ключи читаются локально во время работы.|请选择包含 game_scarlett_master.exe 和 .rpf 档案的 GTA VI 游戏目录。密钥仅在本地运行时读取。|請選擇包含 game_scarlett_master.exe 與 .rpf 封存檔的 GTA VI 遊戲資料夾。金鑰僅於本機執行時讀取。|game_scarlett_master.exe と .rpf を含む GTA VI ゲームフォルダーを選択してください。キーは実行時にローカルで読み取られます。|game_scarlett_master.exe 및 .rpf 아카이브가 있는 GTA VI 게임 폴더를 선택하세요. 키는 런타임에 로컬에서 읽힙니다.|اختر مجلد لعبة GTA VI الذي يحتوي على game_scarlett_master.exe وأرشيفات .rpf.
+Inspect Vehicles, Characters, Animals, Weapons & Items in 360° with real diffuse textures, Explode view, Paint tint, and textured .GLB / .OBJ / .DDS / .PNG export.|Araçları, Karakterleri, Hayvanları, Silah ve Eşyaları orijinal dokularıyla 360° inceleyin; Parçala, Boya Tonu ve dokulu .GLB / .OBJ / .DDS / .PNG dışa aktarın.|Untersuchen Sie Fahrzeuge, Charaktere, Tiere und Waffen in 360° mit Originaltexturen, Explosionsansicht, Lackfarben und GLB/OBJ/DDS/PNG-Export.|Inspecciona vehículos, personajes, animales y armas en 360° con texturas originales, vista despiezada, pintura y exportación GLB/OBJ/DDS/PNG.|Просматривайте транспорт, персонажей, животных и оружие в 360° с оригинальными текстурами, разборкой, покраской и экспортом GLB/OBJ/DDS/PNG.|360° 查看载具、角色、动物和武器，支持原版纹理、爆炸拆解、喷漆调色以及 GLB/OBJ/DDS/PNG 导出。|360° 檢視載具、角色、動物與武器，支援原版紋理、爆炸拆解、噴漆調色與 GLB/OBJ/DDS/PNG 匯出。|車両・キャラクター・動物・武器をオリジナルテクスチャで360°表示し、分解・塗装・GLB/OBJ/DDS/PNG出力に対応。|차량, 캐릭터, 동물, 무기를 원본 텍스처로 360° 확인하고 분해 보기, 도색, GLB/OBJ/DDS/PNG 내보내기를 지원합니다.|استعرض المركبات والشخصيات والحيوانات والأسلحة بزاوية 360° مع الخامات الأصلية والتفكيك والتصدير.
+Browse categorized game audio (Music & Radio, Ambience, Dialogue, SFX) with stereo waveform & live play bar, plus real-time 1.0x Bink 2 (.bk2) video playback.|Kategorize oyun seslerini (Müzik ve Radyo, Ambiyans, Diyalog, SFX) stereo dalga formu ve canlı oynatma çubuğuyla dinleyin, Bink 2 (.bk2) videoları gerçek hızda izleyin.|Durchsuchen Sie kategorisiertes Audio (Musik, Atmosphäre, Dialoge, SFX) mit Stereo-Wellenform und Fortschrittsbalken sowie Echtzeit-Bink-2-Videos.|Explora audio por categorías (Música, Ambiente, Diálogos, SFX) con barra de progreso y reproducción Bink 2 en tiempo real.|Слушайте аудио по категориям (Музыка, Атмосфера, Диалоги, SFX) со стерео-волной и полосой воспроизведения, а также смотрите видео Bink 2.|按分类浏览游戏音频（音乐电台、环境音、对话、音效），配备立体声波形与进度条，并支持实时 Bink 2 视频播放。|依分類瀏覽遊戲音訊（音樂電台、環境音、對話、音效），配備立體聲波形與進度條，並支援即時 Bink 2 影片播放。|音楽・環境音・会話・SFXに分類された音声をステレオ波形と再生バーで再生し、Bink 2 動画も等倍再生。|음악, 앰비언스, 대화, SFX로 분류된 오디오를 스테레오 파형과 재생 바로 감상하고 Bink 2 비디오를 실시간 재생합니다.|تصفح الصوتيات المصنفة (الموسيقى والأجواء والحوارات والمؤثرات) مع شريط التشغيل وفيديو Bink 2.
+Edit any game language (GXT2/0DRP), export/import JSON translations, inspect Scaleform UI & PSIN XML, and press Ctrl+K anytime for instant global search.|Tüm oyun dillerini (GXT2/0DRP) düzenleyin, JSON çeviri dışa/içe aktarın, Scaleform UI & PSIN XML inceleyin ve her yerden Ctrl+K ile anında arama yapın.|Bearbeiten Sie Spielsprachen (GXT2/0DRP), exportieren/importieren Sie JSON, prüfen Sie Scaleform UI & PSIN XML und nutzen Sie Ctrl+K für die Schnellsuche.|Edita cualquier idioma del juego (GXT2/0DRP), importa/exporta JSON, inspecciona Scaleform UI y PSIN XML, y pulsa Ctrl+K para buscar al instante.|Редактируйте языки игры (GXT2/0DRP), экспортируйте/импортируйте JSON, просматривайте Scaleform UI и PSIN XML и используйте Ctrl+K для быстрого поиска.|编辑任意游戏语言 (GXT2/0DRP)、导入导出 JSON、查看 Scaleform UI 与 PSIN XML，随时按 Ctrl+K 全局搜索。|編輯任意遊戲語言 (GXT2/0DRP)、匯入匯出 JSON、檢視 Scaleform UI 與 PSIN XML，隨時按 Ctrl+K 全域搜尋。|ゲーム内言語(GXT2/0DRP)の編集、JSON入出力、Scaleform UI・PSIN XML表示、Ctrl+K高速検索に対応。|게임 언어(GXT2/0DRP) 편집, JSON 입출력, Scaleform UI 및 PSIN XML 검사, Ctrl+K 빠른 검색을 지원합니다.|حرر لغات اللعبة (GXT2/0DRP) وصدر/استورد JSON واستخدم Ctrl+K للبحث الفوري.
+Your original .rpf archives are NEVER modified. All staged replacements and language patches are repacked into a separate mods/ folder and verified automatically.|Orijinal .rpf arşivlerinize ASLA dokunulmaz. Tüm sahnelenen değişiklikler ve dil yamaları ayrı bir mods/ klasörüne paketlenir ve otomatik doğrulanır.|Ihre originalen .rpf-Archive werden NIEMALS verändert. Alle Änderungen werden in einen separaten mods/-Ordner gepackt und automatisch geprüft.|Tus archivos .rpf originales NUNCA se modifican. Todos los cambios se empaquetan en una carpeta mods/ separada y se verifican automáticamente.|Оригинальные архивы .rpf НИКОГДА не изменяются. Все правки и языковые патчи собираются в отдельную папку mods/ с автоматической проверкой.|原始 .rpf 档案永远不会被修改。所有替换与语言补丁都会打包到独立的 mods/ 目录并自动校验。|原始 .rpf 封存檔永遠不會被修改。所有替換與語言補丁都會封裝到獨立的 mods/ 資料夾並自動驗證。|元の .rpf は一切変更されません。すべての変更と翻訳パッチは別の mods/ フォルダーに再パックされ自動検証されます。|원본 .rpf 아카이브는 절대 수정되지 않습니다. 모든 변경과 언어 패치는 별도의 mods/ 폴더에 리팩 및 자동 검증됩니다.|لن يتم تعديل أرشيفات .rpf الأصلية أبداً. يتم حفظ جميع التعديلات في مجلد mods/ منفصل مع التحقق التلقائي.
+Scanning game catalog…|Oyun kataloğu taranıyor…|Spielkatalog wird gescannt…|Escaneando catálogo del juego…|Сканирование каталога игры…|正在扫描游戏目录…|正在掃描遊戲目錄…|ゲームカタログをスキャン中…|게임 카탈로그 스캔 중…|جار فحص فهرس اللعبة…
+Loading asset…|Varlık yükleniyor…|Asset wird geladen…|Cargando recurso…|Загрузка ресурса…|正在加载资源…|正在載入資源…|アセットを読み込み中…|에셋 로드 중…|جار تحميل الأصل…
+Vehicle|Araç|Fahrzeug|Vehículo|Транспорт|载具|載具|車両|차량|مركبة
+Mammal|Memeli|Säugetier|Mamífero|Млекопитающее|哺乳动物|哺乳動物|哺乳類|포유류|ثديي
+Bird|Kuş|Vogel|Ave|Птица|鸟类|鳥類|鳥類|조류|طائر
+Reptile|Sürüngen|Reptil|Reptil|Рептилия|爬行动物|爬行動物|爬虫類|파충류|زاحف
+Fish|Balık|Fisch|Pez|Рыба|鱼类|魚類|魚類|어류|سمك
+Amphibian|Amfibi|Amphibie|Anfibio|Амфибия|两栖动物|兩棲動物|両生類|양서류|برمائي
+Crustacean|Kabuklu|Krebstier|Crustáceo|Ракообразное|甲壳类|甲殼類|甲殻類|갑각류|قشريات
+Insect|Böcek|Insekt|Insecto|Насекомое|昆虫|昆蟲|昆虫|곤충|حشرة
+Creature|Canlı|Kreatur|Criatura|Существо|生物|生物|生物|생물|مخلوق
+Main Character|Ana Karakter|Hauptcharakter|Protagonista|Главный герой|主角|主角|主人公|주인공|الشخصية الرئيسية
+Story / Cutscene|Hikaye / Ara Sahne|Story / Cutscene|Historia / Cinemática|Сюжет / Катсцена|剧情 / 过场|劇情 / 過場|ストーリー|스토리 / 컷신|القصة / المشهد
+Head / Face|Yüz / Kafa|Kopf / Gesicht|Cabeza / Rostro|Голова / Лицо|头部 / 面部|頭部 / 臉部|頭 / 顔|머리 / 얼굴|الرأس / الوجه
+Outfit / Ped|Kıyafet / Ped|Kleidung / Ped|Ropa / Ped|Одежда / Пед|服装 / 角色|服裝 / 角色|衣装 / キャラ|의상 / 캐릭터|ملابس / شخصية
+Weapon|Silah|Waffe|Arma|Оружие|武器|武器|武器|무기|سلاح
+Wheel / Tyre|Jant / Lastik|Felge / Reifen|Llanta / Neumático|Диск / Шина|轮毂 / 轮胎|輪框 / 輪胎|ホイール / タイヤ|휠 / 타이어|عجلة / إطار
+Item / Prop|Eşya / Prop|Objekt / Prop|Objeto / Prop|Предмет / Проп|物品 / 道具|物品 / 道具|アイテム / プロップ|아이템 / 소품|عنصر / مجسم

@@ -1,0 +1,24 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/vicerpf-core",
+    "crates/bcpack",
+    "crates/bink2",
+    "crates/viceforge-formats",
+    "crates/viceforge-app",
+]
+default-members = ["crates/viceforge-app"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[profile.dev]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

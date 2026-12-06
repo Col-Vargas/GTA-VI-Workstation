@@ -1,0 +1,26 @@
+[package]
+name = "viceforge-formats"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Unified GTA VI / RAGE 9 asset decoders (textures, 3D drawables, maps, PSIN/PSO XML, GXT2, AWC Opus, Bink2, RPF9 modding)"
+
+[dependencies]
+vicerpf-core = { path = "../vicerpf-core" }
+bcpack-rs = { path = "../bcpack", default-features = false, features = ["ttpf"] }
+bink2 = { path = "../bink2" }
+anyhow = "1"
+flate2 = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rayon = "1.12"
+png = "0.18"
+ogg = "0.9"
+roxmltree = "0.21"
+block_compression = { version = "0.11", default-features = false, features = ["bc15", "bc7"] }
+rusty-opus = "1.2"
+memmap2 = "0.9"
+glam = "0.29"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif"] }
+swf = "0.3"
+tiny-skia = { version = "0.11", default-features = false, features = ["std", "simd"] }
