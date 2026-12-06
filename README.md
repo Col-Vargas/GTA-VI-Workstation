@@ -23,17 +23,54 @@
 
 ---
 
-## Screenshots
+## Screenshots Gallery (Click to Expand)
 
-### 3D Viewer — 360° Interactive Showroom (`Vehicles`, `Characters`, `Animals`, `Weapons & Items`)
-<p align="center">
-  <img src="docs/preview_3d_viewer.png" alt="Vice Workstation — 3D Viewer" width="100%" />
-</p>
+<details>
+  <summary><strong>1. Interactive 5-Step Tutorial &amp; RPF9 Explorer</strong></summary>
+  <br />
+  <p><strong>First-Launch Visual Onboarding Tutorial</strong></p>
+  <img src="docs/shot_tutorial.png" alt="Vice Workstation — Interactive Tutorial" width="100%" />
+  <br /><br />
+  <p><strong>RPF9 Archive Explorer &amp; Runtime Name Resolution</strong></p>
+  <img src="docs/shot_explorer.png" alt="Vice Workstation — Explorer" width="100%" />
+</details>
 
-### Languages & Localization Patcher — In-Place `GXT2 / 0DRP` Editor
-<p align="center">
-  <img src="docs/preview_languages.png" alt="Vice Workstation — Languages & Localization" width="100%" />
-</p>
+<details>
+  <summary><strong>2. 3D Viewer — 360° Showroom (Vehicles, Characters/Skins, Animals, Weapons &amp; Items)</strong></summary>
+  <br />
+  <p><strong>Characters / Skins &amp; Outfits (Textured 3D Viewport, Explode, Paint Color, GLB/OBJ Export)</strong></p>
+  <img src="docs/shot_3d_character.png" alt="Vice Workstation — 3D Viewer Characters" width="100%" />
+  <br /><br />
+  <p><strong>Weapons &amp; Items (Textured 3D Viewport &amp; Inspector)</strong></p>
+  <img src="docs/shot_3d_weapon.png" alt="Vice Workstation — 3D Viewer Weapons & Items" width="100%" />
+</details>
+
+<details>
+  <summary><strong>3. Textures &amp; Normal Maps (.ztd / .ttpf / BCPack / Gfx10 Detiling)</strong></summary>
+  <br />
+  <p><strong>High-Resolution Texture Viewer (RGBA / Channels / Normal RG / Fit &amp; 1:1 / PNG &amp; DDS Export)</strong></p>
+  <img src="docs/shot_textures.png" alt="Vice Workstation — Textures" width="100%" />
+</details>
+
+<details>
+  <summary><strong>4. Audio Studio (Stereo Opus + Live Play Bar) &amp; Bink 2 Video Player</strong></summary>
+  <br />
+  <p><strong>Categorized Audio Browser (Music &amp; Radio, Ambience, Dialogue, SFX) with Stereo Waveform &amp; Play Bar</strong></p>
+  <img src="docs/shot_audio.png" alt="Vice Workstation — Audio Studio" width="100%" />
+  <br /><br />
+  <p><strong>Real-Time 1.0x Bink 2 (.bk2) Video Player</strong></p>
+  <img src="docs/shot_videos.png" alt="Vice Workstation — Bink 2 Video Player" width="100%" />
+</details>
+
+<details>
+  <summary><strong>5. Languages Patcher (GXT2 / 0DRP) &amp; Safe Modding Workbench</strong></summary>
+  <br />
+  <p><strong>Multi-Language GXT2 / 0DRP Localization Editor &amp; JSON Export/Import</strong></p>
+  <img src="docs/shot_languages.png" alt="Vice Workstation — Languages Patcher" width="100%" />
+  <br /><br />
+  <p><strong>Non-Destructive Modding Workbench (Separate <code>mods/</code> Repack &amp; Integrity Verify)</strong></p>
+  <img src="docs/shot_modding.png" alt="Vice Workstation — Modding Workbench" width="100%" />
+</details>
 
 ---
 
@@ -98,7 +135,7 @@ The compiled executable will be at `target\release\viceforge.exe`.
 ```text
 GTA-VI-Workstation/
 ├── assets/                     # Application logo (PNG & Windows ICO)
-├── docs/                       # Banner and application screenshots
+├── docs/                       # Banner and real application screenshots
 ├── installer/                  # Windows Setup Wizard (ViceWorkstation-Setup.exe)
 └── crates/
     ├── vicerpf-core/           # RPF9 TOC runtime decryption, reading, repacking & verification

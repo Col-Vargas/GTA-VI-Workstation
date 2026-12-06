@@ -42,15 +42,13 @@ pub fn show(ctx: &egui::Context, ui: &mut egui::Ui, state: &mut AppState) {
         }
         ui.separator();
         if ui
-            .selectable_label(state.texture_fit, "Sığdır")
-            .on_hover_text("Dokuyu ekrana ortalayıp otomatik boyutlandırır")
+            .selectable_label(state.texture_fit, tr("Fit"))
             .clicked()
         {
             state.texture_fit = true;
         }
         if ui
             .selectable_label(!state.texture_fit && (state.texture_zoom - 1.0).abs() < 0.01, "1:1")
-            .on_hover_text("Orijinal piksel boyutu")
             .clicked()
         {
             state.texture_fit = false;

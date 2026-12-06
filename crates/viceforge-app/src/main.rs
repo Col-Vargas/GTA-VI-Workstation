@@ -1,6 +1,7 @@
 //! ViceForge Studio — RAGE 9 asset viewer and modding workspace.
 #![cfg_attr(all(windows, not(debug_assertions)), windows_subsystem = "windows")]
 
+mod capture;
 mod catalog;
 mod i18n;
 mod materials;
@@ -25,6 +26,7 @@ struct ViceForgeApp {
     state: AppState,
     settings_open: bool,
     logo_tex: Option<egui::TextureHandle>,
+    capture: Option<capture::DocCapture>,
 }
 
 fn load_app_icon() -> Option<egui::IconData> {
@@ -78,6 +80,7 @@ impl ViceForgeApp {
             state: AppState::new(),
             settings_open: false,
             logo_tex,
+            capture: capture::DocCapture::from_args(),
         }
     }
 
@@ -459,6 +462,9 @@ impl eframe::App for ViceForgeApp {
         );
         if pick_folder_from_tutorial {
             self.choose_game_dir();
+        }
+        if let Some(cap) = self.capture.as_mut() {
+            cap.tick(ctx, &mut self.state);
         }
     }
 }
